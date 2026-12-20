@@ -4,8 +4,8 @@ name: arm64 image
 # Registry, so the fork can be deployed on Raspberry Pi hosts (arm64).
 #
 # The image name is derived from the repository, lowercased. Hardcoding
-# "ghcr.io/piratetokenthemesong/..." here is what broke the first three runs:
-# the owner login is "PirateTokenThemeSong" and Docker rejects any reference
+# "ghcr.io/skibuddy67/..." here is what broke the first three runs:
+# the owner login is "skibuddy67" and Docker rejects any reference
 # with uppercase in the repository path ("repository name must be lowercase").
 
 on:
